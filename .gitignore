@@ -1,0 +1,18 @@
+# Processed Data (regenerated via Jupyter notebooks)
+ckd_processed.csv
+rfckd_processed.csv
+
+# Python / Jupyter Cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environments (Catch-all for local Conda/Venv folders)
+env/
+.env_conda/
+venv/
+.venv/
+
+# Environment Variables & Secrets
+.env
+
